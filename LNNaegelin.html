@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Louis & Noemi</title>
+        <link rel="stylesheet" href="LNNaegelin.css">
+    </head>
+    <body>
+        <script>
+            // Passwort setzten
+            const password = "24.04.2026";
+            let attempts = 3;
+            
+            while(attempts > 0){
+                const userPass = prompt("Bitte Passwort eingeben.");
+                if(userPass === password){
+                    alert("Passwort korrekt! Willkommen.");
+                    break;
+                } else {
+                    attempts--;
+                    if(attempts > 0){
+                        alert("Falsches Passwort!");
+                    } else {
+                        window.location.href = "https://google.com";
+                    }
+                }
+            }
+        </script>
+        <div class="titelbildlogo">
+            <img src="DSC_1054_Bearbeitet_2.jpg" class="engagement-shooting" alt="engagement-shooting">
+            <img src="FamiliyLogo2.jpg" class="familylogo" alt="familylogo">
+        </div>
+        <div class="row">
+            <img src="DSC_1038_Bearbeitet_2.jpg">
+            <img src="DSC_1039_Bearbeitet_2.jpg">
+            <img src="DSC_1040_Bearbeitet_2.jpg">
+        </div>
+        <div class="row">
+            <img src="DSC_1046_Bearbeitet_2.jpg">
+            <img src="DSC_1047_Bearbeitet_2.jpg">
+        </div>
+        
+    </body>
+</html>

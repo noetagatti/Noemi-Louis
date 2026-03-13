@@ -1,0 +1,27 @@
+.titelbildlogo {
+    position:relative;
+    width: 100%;
+}
+.engagement-shooting {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.familylogo {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30%;
+}
+.row {
+   display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 10px;
+    margin-top: 50px;
+}
+.row img {
+    width: 100%;
+    height: auto;
+}
